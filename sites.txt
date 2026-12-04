@@ -1,0 +1,5 @@
+https://example.com
+https://aws.amazon.com
+https://savin.cloud
+http://localhost
+https://this-site-does-not-exist-123.com

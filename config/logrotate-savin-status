@@ -1,0 +1,10 @@
+/home/deploy/savin-status/logs/*.log {
+    daily
+    rotate 7
+    compress
+    delaycompress
+    missingok
+    notifempty
+    create 0644 deploy deploy
+    su deploy deploy
+}
